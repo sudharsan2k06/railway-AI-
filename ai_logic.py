@@ -1,16 +1,3 @@
-"""
-ai_logic.py
-Handles all communication with the Google Gemini API. This is the
-"brain" of RailwayAI — it takes the user's question plus relevant train
-context and returns a natural-language answer.
-
-Uses Gemini instead of a paid-per-token LLM because Gemini's free tier
-(no credit card required) is generous enough for a demo/interview project:
-currently 10 requests/minute and a substantial daily request cap on
-gemini-2.5-flash. See https://ai.google.dev/gemini-api/docs/pricing for the
-current limits if you outgrow them.
-"""
-
 import os
 from dotenv import load_dotenv
 import google.generativeai as genai
@@ -58,8 +45,7 @@ def get_ai_response(user_query: str, train_context: str) -> str:
         return response.text
 
     except google_exceptions.ResourceExhausted:
-        # Free tier rate limit hit (429) — most common failure mode on
-        # the free tier, so it gets its own friendly message.
+        # Free tier rate limit hit (429) 
         return (
             "I'm getting a lot of requests right now and hit the free "
             "tier's rate limit. Please wait a few seconds and try again."
