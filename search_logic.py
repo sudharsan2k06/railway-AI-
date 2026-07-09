@@ -1,11 +1,3 @@
-"""
-search_logic.py
-Search functions over the mock train database. Kept separate from
-trains_database.py so the "data layer" and "query layer" are cleanly split —
-this makes it trivial to swap trains_database.py for a real API later
-without touching any search logic.
-"""
-
 from trains_database import get_all_trains
 
 
@@ -65,7 +57,7 @@ def build_context_for_query(user_query: str) -> str:
             matches.append(t)
 
     if not matches:
-        # No direct match — hand over the full database so Claude can still
+        # No direct match — hand over the full database so gemmini   can still
         # be helpful (e.g. suggest closest options).
         matches = trains
 
