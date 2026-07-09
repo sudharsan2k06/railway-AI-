@@ -1,10 +1,3 @@
-"""
-speech_module.py
-Speech-to-text using the SpeechRecognition library (Google Web Speech API
-backend). This runs on the client machine/microphone, so it's used by
-local/CLI testing rather than the deployed Flask server directly.
-"""
-
 import speech_recognition as sr
 
 
