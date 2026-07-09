@@ -34,7 +34,7 @@ be tested and integrated without a microphone.
 | Layer            | Technology                          |
 |------------------|--------------------------------------|
 | Backend          | Flask 3.0.0                          |
-| LLM              | Anthropic Claude (claude-3-5-sonnet) |
+| LLM              | Google Gemini (Flash2.5) |
 | Speech-to-text   | SpeechRecognition 3.10.0 (Google STT)|
 | Text-to-speech   | pyttsx3 2.90 (offline)               |
 | Data             | In-memory mock database (10 trains)  |
